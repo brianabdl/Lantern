@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the launcher or lock screen does not work as expected.
+labels: [bug]
+body:
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options:
+        - Launcher (home screen)
+        - Lock screen (LSPosed module)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: Steps to reproduce, what you saw, what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, ROM and Android version
+      placeholder: e.g. Pixel 8, stock Android 15 / TECNO LJ7, HiOS 15
+    validations:
+      required: true
+  - type: input
+    id: lsposed
+    attributes:
+      label: LSPosed version (lock screen issues only)
+      placeholder: e.g. LSPosed 1.10.1 (Zygisk)
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: >
+        For lock screen issues, include LSPosed's module log (lines starting with "Lantern:").
+        Remove anything personal, such as notification text, before posting.
+      render: text

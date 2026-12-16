@@ -1,0 +1,2 @@
+# LSPosed instantiates the hook entry by name (assets/xposed_init).
+-keep class com.lantern.android.xposed.** { *; }
