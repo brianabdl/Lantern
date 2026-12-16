@@ -20,5 +20,5 @@ All notable changes to this project are documented here. The format follows
 - The lock screen restyles SystemUI's notifications to match (monospace, no cards, no app icons)
   and restores them in the pulled-down shade.
 
-[Unreleased]: https://github.com/brianabdl/lantern/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/brianabdl/lantern/releases/tag/v1.0.0
+[Unreleased]: https://github.com/brianabdl/Lantern/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/brianabdl/Lantern/releases/tag/v1.0.0

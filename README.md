@@ -5,7 +5,7 @@
 **A terminal-style home screen and lock screen for Android.**
 Launch apps without the noise.
 
-[![CI](https://github.com/brianabdl/lantern/actions/workflows/ci.yml/badge.svg)](https://github.com/brianabdl/lantern/actions/workflows/ci.yml)
+[![CI](https://github.com/brianabdl/Lantern/actions/workflows/ci.yml/badge.svg)](https://github.com/brianabdl/Lantern/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 ![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
@@ -57,7 +57,7 @@ and launch counts stay in the app's private storage on your phone.
 
 ## Install
 
-1. Download the latest APK from [Releases](https://github.com/brianabdl/lantern/releases) and install it.
+1. Download the latest APK from [Releases](https://github.com/brianabdl/Lantern/releases) and install it.
 2. Press Home and choose **Lantern**, then **Always**.
    You can also set it in **Settings › Apps › Default apps › Home app**.
 
@@ -73,7 +73,7 @@ so it needs a rooted phone with LSPosed installed.
 > The module has been tested on **TECNO HiOS (Android 15)** only. It finds the lock screen's
 > parts by their view IDs, and other ROMs may name them differently. Every hook is wrapped in
 > error handling, so on an unsupported ROM it does nothing instead of crashing SystemUI.
-> If it does not work on your phone, please [open an issue](https://github.com/brianabdl/lantern/issues/new/choose)
+> If it does not work on your phone, please [open an issue](https://github.com/brianabdl/Lantern/issues/new/choose)
 > with your device and ROM.
 
 ## Build from source
@@ -82,8 +82,8 @@ Requirements: the Android SDK (API 37) and JDK 17 or newer to start Gradle. Grad
 the JDK the build itself uses (25) on first run.
 
 ```bash
-git clone https://github.com/brianabdl/lantern.git
-cd lantern
+git clone https://github.com/brianabdl/Lantern.git
+cd Lantern
 ./gradlew assembleDebug          # app/build/outputs/apk/debug/app-debug.apk
 ./gradlew testDebugUnitTest lintDebug
 ```

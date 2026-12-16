@@ -5,7 +5,7 @@ fast and terminal-like.
 
 ## Reporting bugs
 
-Use the [issue templates](https://github.com/brianabdl/lantern/issues/new/choose). For lock
+Use the [issue templates](https://github.com/brianabdl/Lantern/issues/new/choose). For lock
 screen problems, always include your device, ROM, Android version and LSPosed version: the
 module depends on SystemUI's view IDs, which differ between ROMs.
 

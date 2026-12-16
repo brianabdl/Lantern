@@ -5,7 +5,7 @@ reach the launcher or an app from the lock screen without unlocking, or content 
 lock screen that the system would have hidden.
 
 Please **do not open a public issue** for these. Report them privately through
-[GitHub security advisories](https://github.com/brianabdl/lantern/security/advisories/new).
+[GitHub security advisories](https://github.com/brianabdl/Lantern/security/advisories/new).
 Include the device, ROM, Android version and steps to reproduce. You can expect a first reply
 within a week.
 
